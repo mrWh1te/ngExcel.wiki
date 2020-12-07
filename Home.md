@@ -25,3 +25,4 @@ These issues have not yet been added to the Issues tracker.
  - *Spike* Pivot tables
  - *Spike* text to columns
  - *Spike* remove duplicates
+ - *Spike* presentation mode (i.e. non used cells are greyed out to fade into the background to make it easier to focus on the data, clipping the spreadsheet to the cells with data in a rectangle shape)
