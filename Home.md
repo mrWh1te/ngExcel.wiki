@@ -22,6 +22,6 @@ These issues have not yet been added to the Issues tracker.
  - Merge Cells
  - Graphs (start with basic line chart)
  - *Spike* Statistical analysis tools
- - *Spike* Pivote tables
+ - *Spike* Pivot tables
  - *Spike* text to columns
  - *Spike* remove duplicates
